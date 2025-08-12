@@ -146,11 +146,12 @@
 
     <!-- Sidebar Message -->
     <div class="sidebar-card d-none d-lg-flex">
-        <img class="sidebar-card-illustration mb-2" src="<?= base_url('assets/img/undraw_books.svg'); ?>" alt="Books">
+        <img class="sidebar-card-illustration mb-2" src="<?= base_url('assets/img/undraw_books.svg');
+        ?>" alt="Books">
         <p class="text-center mb-2"><strong>Sistem Perpustakaan</strong> Digital untuk kemudahan pengelolaan buku!</p>
         <a class="btn btn-success btn-sm" href="<?= base_url('user/profile'); ?>">Lihat Profile</a>
     </div>
 
-
+    
 </ul>
 <!-- End of Sidebar -->

@@ -26,6 +26,7 @@
             <label for="stok">Stok</label>
             <input type="number" name="stok" id="stok" class="form-control" value="<?= esc($buku['stok']); ?>" required>
         </div>
+        
         <button type="submit" class="btn btn-primary">Update</button>
     </form>
 </div>
