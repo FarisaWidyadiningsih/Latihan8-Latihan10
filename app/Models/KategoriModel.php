@@ -1,5 +1,7 @@
 <?php
+
 namespace App\Models;
+
 use CodeIgniter\Model;
 
 class KategoriModel extends Model
@@ -15,11 +17,18 @@ class KategoriModel extends Model
 
     protected $validationMessages = [
         'kategori' => [
-            'required' => 'Kategori harus diisi',
-            'is_unique' => 'Kategori sudah ada'
+            'required'   => 'Kategori harus diisi',
+            'is_unique'  => 'Kategori sudah ada'
         ]
     ];
 
+    // ✅ Fungsi untuk ambil semua data kategori
+    public function getAllKategori()
+    {
+        return $this->findAll();
+    }
+
+    // ✅ Fungsi untuk ambil data kategori dalam format array [id => nama_kategori]
     public function getKategoriOptions()
     {
         $data = $this->findAll();
